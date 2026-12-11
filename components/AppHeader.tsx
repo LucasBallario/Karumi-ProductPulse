@@ -4,16 +4,20 @@ type AppHeaderProps = {
 
 export function AppHeader({ demos }: AppHeaderProps) {
   return (
-    <header className="flex flex-wrap items-end justify-between gap-3 border-b border-[var(--color-hairline)] pb-4">
+    <header className="flex flex-wrap items-end justify-between gap-3 border-b border-[var(--color-hairline)] pb-5">
       <div>
-        <p className="text-xs uppercase tracking-[0.14em] text-[var(--color-neutral)]">
-          Karumi add-on prototype
-        </p>
+        <div className="flex items-center gap-2">
+          <span className="accent-pill">Prototype</span>
+          <p className="text-xs uppercase tracking-[0.14em] text-[var(--color-neutral)]">
+            Karumi add-on
+          </p>
+        </div>
         <h1
-          className="mt-1 text-3xl text-[var(--color-primary)] md:text-4xl"
-          style={{ fontFamily: "var(--font-display)" }}
+          className="mt-2 text-3xl text-[var(--color-primary)] md:text-4xl"
+          style={{ fontFamily: "var(--font-display)", textWrap: "balance" }}
         >
-          Product Pulse · Atlas
+          Product Pulse{" "}
+          <span className="text-[var(--color-accent-hot)]">· Atlas</span>
         </h1>
       </div>
       <p className="text-sm text-[var(--color-faint)]">

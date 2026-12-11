@@ -25,7 +25,7 @@ export default function Home() {
   const conversion = conversionByFeature(sessions);
 
   return (
-    <main className="min-h-screen bg-[var(--color-surface)]">
+    <main className="page-shell">
       <div className="mx-auto max-w-[1400px] px-4 py-6 md:px-8 md:py-8">
         <AppHeader demos={kpis.demos} />
         <div className="mt-6 grid gap-6 lg:grid-cols-[1.4fr_1fr]">

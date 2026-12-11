@@ -9,7 +9,7 @@ export function ConversionStrip({ rows }: { rows: ConversionRow[] }) {
   const top = rows[0];
 
   return (
-    <section className="rounded-[8px] border border-[var(--color-hairline)] bg-[var(--color-canvas)] p-4">
+    <section className="panel p-4">
       <div className="mb-3 flex flex-wrap items-baseline justify-between gap-2">
         <h2
           className="text-xl text-[var(--color-primary)]"
@@ -36,7 +36,7 @@ export function ConversionStrip({ rows }: { rows: ConversionRow[] }) {
             <span className="text-[var(--color-faint)]">
               {Math.round(row.trialRate * 100)}% trial
             </span>
-            <span className="min-w-[4.5rem] text-right font-semibold text-[var(--color-accent)]">
+            <span className="min-w-[4.5rem] text-right font-semibold text-[var(--color-accent-hot)]">
               {row.liftVsBaseline.toFixed(1)}×
             </span>
           </li>

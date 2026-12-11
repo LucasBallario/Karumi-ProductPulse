@@ -12,7 +12,7 @@ export function SamplePrompts({ onSelect }: SamplePromptsProps) {
           key={sample.id}
           type="button"
           onClick={() => onSelect(sample.text)}
-          className="rounded-[6px] border border-[var(--color-hairline)] bg-[var(--color-canvas)] px-3 py-1.5 text-xs font-medium text-[var(--color-body)] hover:border-[var(--color-accent)]"
+          className="rounded-full border border-[var(--color-hairline)] bg-white/80 px-3 py-1.5 text-xs font-medium text-[var(--color-body)] transition-colors hover:border-[#f6cdb8] hover:bg-[#fff1e8] hover:text-[var(--color-accent)]"
         >
           {sample.label}
         </button>

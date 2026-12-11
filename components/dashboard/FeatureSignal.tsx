@@ -14,7 +14,7 @@ export function FeatureSignal({ rows }: { rows: FeatureRow[] }) {
   const max = rows[0]?.count ?? 1;
 
   return (
-    <section className="rounded-[8px] border border-[var(--color-hairline)] bg-[var(--color-canvas)] p-4 md:p-5">
+    <section className="panel p-4 md:p-5">
       <div className="mb-4 flex items-baseline justify-between gap-3">
         <h2
           className="text-2xl text-[var(--color-primary)]"
@@ -25,10 +25,14 @@ export function FeatureSignal({ rows }: { rows: FeatureRow[] }) {
         <p className="text-sm text-[var(--color-neutral)]">Demand by module</p>
       </div>
       <ul className="space-y-3">
-        {rows.map((row) => {
+        {rows.map((row, i) => {
           const open = openId === row.id;
           return (
-            <li key={row.id}>
+            <li
+              key={row.id}
+              className="fade-up"
+              style={{ animationDelay: `${i * 40}ms` }}
+            >
               <button
                 type="button"
                 onClick={() => setOpenId(open ? null : row.id)}
@@ -40,10 +44,13 @@ export function FeatureSignal({ rows }: { rows: FeatureRow[] }) {
                   </span>
                   <span className="text-[var(--color-faint)]">{row.count}</span>
                 </div>
-                <div className="h-2 overflow-hidden rounded-full bg-[var(--color-surface)]">
+                <div className="h-2 overflow-hidden rounded-full bg-[var(--color-surface-warm)]">
                   <div
-                    className="h-full rounded-full bg-[var(--color-accent)]"
-                    style={{ width: `${(row.count / max) * 100}%` }}
+                    className="signal-bar"
+                    style={{
+                      width: `${(row.count / max) * 100}%`,
+                      animationDelay: `${80 + i * 45}ms`,
+                    }}
                   />
                 </div>
               </button>

@@ -6,7 +6,7 @@ type CompetitorRow = {
 
 export function CompetitiveIntel({ rows }: { rows: CompetitorRow[] }) {
   return (
-    <section className="rounded-[8px] border border-[var(--color-hairline)] bg-[var(--color-canvas)] p-4">
+    <section className="panel p-4">
       <h2
         className="text-xl text-[var(--color-primary)]"
         style={{ fontFamily: "var(--font-display)" }}

@@ -42,13 +42,16 @@ export function LivePulsePanel() {
   }
 
   return (
-    <section className="rounded-[8px] border border-[var(--color-hairline)] bg-[var(--color-canvas)] p-4 md:p-5">
-      <h2
-        className="text-2xl text-[var(--color-primary)]"
-        style={{ fontFamily: "var(--font-display)" }}
-      >
-        Live Pulse
-      </h2>
+    <section className="panel p-4 md:p-5">
+      <div className="flex items-center gap-2">
+        <span className="live-dot" aria-hidden />
+        <h2
+          className="text-2xl text-[var(--color-primary)]"
+          style={{ fontFamily: "var(--font-display)" }}
+        >
+          Live Pulse
+        </h2>
+      </div>
       <p className="mt-1 text-sm text-[var(--color-neutral)]">
         Paste a demo transcript. Classification stays local — it does not rewrite
         the dashboard history.
@@ -68,16 +71,19 @@ export function LivePulsePanel() {
         onChange={(e) => setText(e.target.value)}
         rows={8}
         placeholder="Paste a demo transcript or question…"
-        className="mt-3 w-full resize-y rounded-[8px] border border-[var(--color-hairline)] bg-[var(--color-surface)] p-3 text-sm text-[var(--color-body)] outline-none focus:border-[var(--color-accent)]"
+        className="mt-3 w-full resize-y rounded-[8px] border border-[var(--color-hairline)] bg-[var(--color-surface)] p-3 text-sm text-[var(--color-body)] outline-none transition-colors focus:border-[var(--color-accent)] focus:bg-white"
       />
 
       <button
         type="button"
         onClick={analyze}
         disabled={loading}
-        className="mt-3 rounded-[6px] bg-[var(--color-primary)] px-4 py-2 text-sm font-semibold text-white disabled:opacity-60"
+        className="karumi-cta mt-3"
       >
-        {loading ? "Analyzing…" : "Analyze"}
+        <span className="karumi-cta__shimmer" aria-hidden />
+        <span className="karumi-cta__label">
+          {loading ? "Analyzing…" : "Analyze"}
+        </span>
       </button>
 
       {error && (
@@ -87,7 +93,10 @@ export function LivePulsePanel() {
       )}
 
       {result && (
-        <div className="mt-5 space-y-4 border-t border-[var(--color-hairline)] pt-4">
+        <div
+          key={result.recommendation.title + result.features.map((f) => f.id).join()}
+          className="stagger mt-5 space-y-4 border-t border-[var(--color-hairline)] pt-4"
+        >
           <div>
             <p className="text-xs uppercase tracking-wide text-[var(--color-neutral)]">
               Features
@@ -99,7 +108,7 @@ export function LivePulsePanel() {
               {result.features.map((f) => (
                 <span
                   key={f.id}
-                  className="rounded-full border border-[var(--color-hairline)] px-3 py-1 text-xs font-medium"
+                  className="rounded-full border border-[#f6cdb8] bg-[#fff1e8] px-3 py-1 text-xs font-medium text-[var(--color-accent)]"
                 >
                   {f.label} · {Math.round(f.confidence * 100)}%
                 </span>
@@ -136,8 +145,8 @@ export function LivePulsePanel() {
             )}
           </div>
 
-          <div className="rounded-[8px] bg-[var(--color-surface)] p-3">
-            <p className="text-xs uppercase tracking-wide text-[var(--color-neutral)]">
+          <div className="rounded-[8px] border border-[#f6cdb8] bg-[linear-gradient(160deg,#fff7f0_0%,#ffe8da_100%)] p-3">
+            <p className="text-xs uppercase tracking-wide text-[var(--color-accent-hot)]">
               Recommendation · {result.recommendation.owner}
             </p>
             <p

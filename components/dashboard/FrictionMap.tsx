@@ -6,7 +6,7 @@ type FrictionRow = {
 
 export function FrictionMap({ rows }: { rows: FrictionRow[] }) {
   return (
-    <section className="rounded-[8px] border border-[var(--color-hairline)] bg-[var(--color-canvas)] p-4">
+    <section className="panel p-4">
       <h2
         className="text-xl text-[var(--color-primary)]"
         style={{ fontFamily: "var(--font-display)" }}
@@ -29,7 +29,7 @@ export function FrictionMap({ rows }: { rows: FrictionRow[] }) {
               </span>
             </div>
             {row.kgGap && (
-              <span className="mt-2 inline-block rounded-[4px] bg-[var(--color-surface)] px-2 py-0.5 text-xs font-semibold text-[var(--color-accent-hot)]">
+              <span className="mt-2 inline-block rounded-[4px] bg-[#fff1e8] px-2 py-0.5 text-xs font-semibold text-[var(--color-accent)]">
                 KG gap
               </span>
             )}
