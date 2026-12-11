@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 type AppHeaderProps = {
   demos: number;
 };
@@ -6,14 +8,22 @@ export function AppHeader({ demos }: AppHeaderProps) {
   return (
     <header className="flex flex-wrap items-end justify-between gap-3 border-b border-[var(--color-hairline)] pb-5">
       <div>
-        <div className="flex items-center gap-2">
-          <span className="accent-pill">Prototype</span>
-          <p className="text-xs uppercase tracking-[0.14em] text-[var(--color-neutral)]">
-            Karumi add-on
+        <div className="flex flex-wrap items-center gap-3">
+          <Image
+            src="/logo-karumi.svg"
+            alt="Karumi"
+            width={107}
+            height={20}
+            priority
+            className="h-5 w-auto"
+          />
+          <span className="accent-pill">Unofficial demo</span>
+          <p className="text-xs text-[var(--color-neutral)]">
+            Not affiliated with Karumi — built as an application showcase
           </p>
         </div>
         <h1
-          className="mt-2 text-3xl text-[var(--color-primary)] md:text-4xl"
+          className="mt-3 text-3xl text-[var(--color-primary)] md:text-4xl"
           style={{ fontFamily: "var(--font-display)", textWrap: "balance" }}
         >
           Product Pulse{" "}
