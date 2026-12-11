@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Product Pulse
 
-## Getting Started
+Unofficial demo. Not affiliated with Karumi.
 
-First, run the development server:
+I built this after looking at [karumi.ai](https://karumi.ai/). Their agents already capture a ton of signal in every live demo: what people ask, where they get stuck, which competitors come up. That signal lands in the CRM lead by lead. Fine for sales follow-up. Bad if you want the product view: what is the market asking for, across all demos?
+
+Product Pulse is that missing layer. Left side is an aggregated dashboard (fake Atlas-style SaaS customer, ~96 demo sessions). Right side is Live Pulse: paste a transcript, get features / friction / competitors / one recommendation. Analyze also bumps the dashboard for the current browser session so founders can feel the loop.
+
+## Run it
+
+```bash
+npm install
+cp .env.example .env.local
+```
+
+Put your `OPENAI_API_KEY` in `.env.local`, then:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000). Without a key the dashboard still works; Analyze just tells you the key is missing.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm test
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## How I'd demo it
 
-## Learn More
+Open the page. Skim Feature Signal. Hit **Full session** on the right, Analyze, watch the left side move. That's the pitch.
 
-To learn more about Next.js, take a look at the following resources:
+## Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Next.js, TypeScript, Tailwind, Vitest, OpenAI (`gpt-4o-mini`). Spec and plan live under `docs/superpowers/`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built by Lucas Ballario.
