@@ -26,8 +26,7 @@ export function AppHeader({ demos }: AppHeaderProps) {
           className="mt-3 text-3xl text-[var(--color-primary)] md:text-4xl"
           style={{ fontFamily: "var(--font-display)", textWrap: "balance" }}
         >
-          Product Pulse{" "}
-          <span className="text-[var(--color-accent-hot)]">· Atlas</span>
+          Product Pulse
         </h1>
       </div>
       <p className="text-sm text-[var(--color-faint)]">

@@ -8,9 +8,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Product Pulse · Atlas",
+  title: "Product Pulse",
   description:
-    "Turn every Karumi live demo into product intelligence for Atlas.",
+    "Turn every Karumi live demo into product intelligence.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
