@@ -1,22 +1,14 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { SamplePrompts } from "@/components/live-pulse/SamplePrompts";
 import type { PulseResponse } from "@/lib/pulse/schema";
 
-type LivePulsePanelProps = {
-  onResultChange?: (hasResult: boolean) => void;
-};
-
-export function LivePulsePanel({ onResultChange }: LivePulsePanelProps) {
+export function LivePulsePanel() {
   const [text, setText] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<PulseResponse | null>(null);
-
-  useEffect(() => {
-    onResultChange?.(result !== null);
-  }, [result, onResultChange]);
 
   async function analyze() {
     const trimmed = text.trim();
