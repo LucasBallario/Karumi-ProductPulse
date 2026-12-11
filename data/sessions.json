@@ -1,0 +1,2443 @@
+[
+  {
+    "id": "atlas-001",
+    "date": "2026-11-28",
+    "durationMinutes": 21,
+    "persona": "CS leader · B2B SaaS",
+    "outcome": "trial",
+    "features": [
+      "forms",
+      "permissions"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Confused by automation trigger UI",
+        "kgGap": false
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Coda",
+        "context": "Team likes Coda packs"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "forms",
+        "text": "Do forms support conditional fields?"
+      },
+      {
+        "featureId": "permissions",
+        "text": "We need SSO before we roll this out."
+      }
+    ]
+  },
+  {
+    "id": "atlas-002",
+    "date": "2026-11-18",
+    "durationMinutes": 8,
+    "persona": "IT admin · Mid-market",
+    "outcome": "lost",
+    "features": [
+      "automations",
+      "bases"
+    ],
+    "frictionEvents": [],
+    "competitors": [
+      {
+        "name": "Coda",
+        "context": "Team likes Coda packs"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "automations",
+        "text": "Can automations fire on linked-record changes?"
+      },
+      {
+        "featureId": "bases",
+        "text": "How many bases can one workspace hold?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-003",
+    "date": "2026-12-10",
+    "durationMinutes": 25,
+    "persona": "Security lead · Enterprise",
+    "outcome": "trial",
+    "features": [
+      "integrations",
+      "automations",
+      "permissions"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Reprompted about Salesforce field mapping",
+        "kgGap": true
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "integrations",
+        "text": "Is there a native Salesforce sync?"
+      },
+      {
+        "featureId": "automations",
+        "text": "Can automations fire on linked-record changes?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-004",
+    "date": "2026-11-01",
+    "durationMinutes": 22,
+    "persona": "RevOps · Growth stage",
+    "outcome": "meeting",
+    "features": [
+      "views",
+      "interfaces",
+      "automations"
+    ],
+    "frictionEvents": [],
+    "competitors": [
+      {
+        "name": "Smartsheet",
+        "context": "Migrating from Smartsheet grids"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "views",
+        "text": "Do filtered views stay live for stakeholders?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-005",
+    "date": "2026-11-26",
+    "durationMinutes": 31,
+    "persona": "Security lead · Enterprise",
+    "outcome": "trial",
+    "features": [
+      "sync"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Prospect interrupted during Interfaces tour",
+        "kgGap": false
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "sync",
+        "text": "How reliable is two-way sync with our warehouse?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-006",
+    "date": "2026-11-26",
+    "durationMinutes": 26,
+    "persona": "RevOps · Growth stage",
+    "outcome": "trial",
+    "features": [
+      "permissions",
+      "views"
+    ],
+    "frictionEvents": [],
+    "competitors": [
+      {
+        "name": "Smartsheet",
+        "context": "Migrating from Smartsheet grids"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "permissions",
+        "text": "Can we do row-level permissions for contractors?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-007",
+    "date": "2026-11-18",
+    "durationMinutes": 23,
+    "persona": "Data lead · Marketplace",
+    "outcome": "meeting",
+    "features": [
+      "views",
+      "integrations"
+    ],
+    "frictionEvents": [],
+    "competitors": [
+      {
+        "name": "Notion",
+        "context": "Leaving Notion for richer data"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "views",
+        "text": "Do filtered views stay live for stakeholders?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-008",
+    "date": "2026-11-22",
+    "durationMinutes": 34,
+    "persona": "RevOps · Growth stage",
+    "outcome": "nurture",
+    "features": [
+      "bases"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Prospect interrupted during Interfaces tour",
+        "kgGap": false
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "bases",
+        "text": "Can we template bases for each customer?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-009",
+    "date": "2026-12-14",
+    "durationMinutes": 22,
+    "persona": "Data lead · Marketplace",
+    "outcome": "nurture",
+    "features": [
+      "integrations"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "integrations",
+        "text": "Is there a native Salesforce sync?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-010",
+    "date": "2026-12-24",
+    "durationMinutes": 28,
+    "persona": "Ops lead · Series B SaaS",
+    "outcome": "lost",
+    "features": [
+      "automations",
+      "permissions",
+      "forms"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Confused by automation trigger UI",
+        "kgGap": false
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Smartsheet",
+        "context": "Smartsheet for Gantt, Atlas for ops"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "automations",
+        "text": "Does this replace our Monday automations?"
+      },
+      {
+        "featureId": "permissions",
+        "text": "We need SSO before we roll this out."
+      }
+    ]
+  },
+  {
+    "id": "atlas-011",
+    "date": "2026-12-14",
+    "durationMinutes": 22,
+    "persona": "Data lead · Marketplace",
+    "outcome": "meeting",
+    "features": [
+      "integrations"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "No clear answer on warehouse conflict resolution",
+        "kgGap": true
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Notion",
+        "context": "Leaving Notion for richer data"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "integrations",
+        "text": "How fresh is the Slack notification data?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-012",
+    "date": "2026-11-18",
+    "durationMinutes": 27,
+    "persona": "Data lead · Marketplace",
+    "outcome": "nurture",
+    "features": [
+      "bases",
+      "views"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "bases",
+        "text": "Can we template bases for each customer?"
+      },
+      {
+        "featureId": "views",
+        "text": "Do filtered views stay live for stakeholders?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-013",
+    "date": "2026-12-23",
+    "durationMinutes": 14,
+    "persona": "CS leader · B2B SaaS",
+    "outcome": "meeting",
+    "features": [
+      "views",
+      "automations",
+      "sync"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "views",
+        "text": "Do filtered views stay live for stakeholders?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-014",
+    "date": "2026-12-08",
+    "durationMinutes": 24,
+    "persona": "Founder · Early stage",
+    "outcome": "trial",
+    "features": [
+      "integrations",
+      "permissions"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Confused by automation trigger UI",
+        "kgGap": false
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Smartsheet",
+        "context": "Migrating from Smartsheet grids"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "integrations",
+        "text": "Is there a native Salesforce sync?"
+      },
+      {
+        "featureId": "permissions",
+        "text": "Can we do row-level permissions for contractors?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-015",
+    "date": "2026-11-05",
+    "durationMinutes": 25,
+    "persona": "CS leader · B2B SaaS",
+    "outcome": "nurture",
+    "features": [
+      "sync"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Asked twice how SCIM sync works",
+        "kgGap": true
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "sync",
+        "text": "What happens if sync conflicts on the same row?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-016",
+    "date": "2026-11-27",
+    "durationMinutes": 16,
+    "persona": "Security lead · Enterprise",
+    "outcome": "lost",
+    "features": [
+      "forms",
+      "automations",
+      "permissions"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "forms",
+        "text": "Do forms support conditional fields?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-017",
+    "date": "2026-12-17",
+    "durationMinutes": 11,
+    "persona": "Security lead · Enterprise",
+    "outcome": "meeting",
+    "features": [
+      "automations",
+      "permissions"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Prospect interrupted during Interfaces tour",
+        "kgGap": false
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "automations",
+        "text": "Does this replace our Monday automations?"
+      },
+      {
+        "featureId": "permissions",
+        "text": "We need SSO before we roll this out."
+      }
+    ]
+  },
+  {
+    "id": "atlas-018",
+    "date": "2026-11-16",
+    "durationMinutes": 15,
+    "persona": "Data lead · Marketplace",
+    "outcome": "meeting",
+    "features": [
+      "sync",
+      "bases"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "sync",
+        "text": "What happens if sync conflicts on the same row?"
+      },
+      {
+        "featureId": "bases",
+        "text": "Can we template bases for each customer?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-019",
+    "date": "2026-11-19",
+    "durationMinutes": 8,
+    "persona": "IT admin · Mid-market",
+    "outcome": "meeting",
+    "features": [
+      "bases",
+      "sync",
+      "forms"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "bases",
+        "text": "Can we template bases for each customer?"
+      },
+      {
+        "featureId": "sync",
+        "text": "What happens if sync conflicts on the same row?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-020",
+    "date": "2026-12-06",
+    "durationMinutes": 28,
+    "persona": "Product manager · Scale-up",
+    "outcome": "lost",
+    "features": [
+      "permissions",
+      "forms"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "permissions",
+        "text": "We need SSO before we roll this out."
+      },
+      {
+        "featureId": "forms",
+        "text": "Can external partners submit via forms without seats?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-021",
+    "date": "2026-12-06",
+    "durationMinutes": 35,
+    "persona": "RevOps · Growth stage",
+    "outcome": "nurture",
+    "features": [
+      "automations",
+      "integrations"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Reprompted about Salesforce field mapping",
+        "kgGap": true
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Notion",
+        "context": "Leaving Notion for richer data"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "automations",
+        "text": "Can automations fire on linked-record changes?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-022",
+    "date": "2026-11-18",
+    "durationMinutes": 33,
+    "persona": "Data lead · Marketplace",
+    "outcome": "nurture",
+    "features": [
+      "permissions",
+      "interfaces",
+      "bases"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "No clear answer on warehouse conflict resolution",
+        "kgGap": true
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "permissions",
+        "text": "Is SCIM available for group sync?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-023",
+    "date": "2026-12-18",
+    "durationMinutes": 28,
+    "persona": "Data lead · Marketplace",
+    "outcome": "trial",
+    "features": [
+      "bases",
+      "integrations",
+      "permissions"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "No clear answer on warehouse conflict resolution",
+        "kgGap": true
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "bases",
+        "text": "How many bases can one workspace hold?"
+      },
+      {
+        "featureId": "integrations",
+        "text": "Is there a native Salesforce sync?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-024",
+    "date": "2026-11-08",
+    "durationMinutes": 15,
+    "persona": "Ops lead · Series B SaaS",
+    "outcome": "trial",
+    "features": [
+      "sync",
+      "permissions"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "sync",
+        "text": "What happens if sync conflicts on the same row?"
+      },
+      {
+        "featureId": "permissions",
+        "text": "Is SCIM available for group sync?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-025",
+    "date": "2026-11-21",
+    "durationMinutes": 16,
+    "persona": "Data lead · Marketplace",
+    "outcome": "lost",
+    "features": [
+      "views",
+      "forms",
+      "automations"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Agent hedged on row-level permissions",
+        "kgGap": true
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "views",
+        "text": "How many views can one base hold?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-026",
+    "date": "2026-12-19",
+    "durationMinutes": 28,
+    "persona": "Data lead · Marketplace",
+    "outcome": "meeting",
+    "features": [
+      "automations"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "automations",
+        "text": "Does this replace our Monday automations?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-027",
+    "date": "2026-11-20",
+    "durationMinutes": 28,
+    "persona": "Data lead · Marketplace",
+    "outcome": "nurture",
+    "features": [
+      "permissions",
+      "interfaces"
+    ],
+    "frictionEvents": [],
+    "competitors": [
+      {
+        "name": "Notion",
+        "context": "Leaving Notion for richer data"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "permissions",
+        "text": "Can we do row-level permissions for contractors?"
+      },
+      {
+        "featureId": "interfaces",
+        "text": "Do interfaces support role-based layouts?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-028",
+    "date": "2026-11-06",
+    "durationMinutes": 17,
+    "persona": "IT admin · Mid-market",
+    "outcome": "trial",
+    "features": [
+      "forms",
+      "permissions"
+    ],
+    "frictionEvents": [],
+    "competitors": [
+      {
+        "name": "Notion",
+        "context": "Comparing workspaces to Notion"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "forms",
+        "text": "Do forms support conditional fields?"
+      },
+      {
+        "featureId": "permissions",
+        "text": "We need SSO before we roll this out."
+      }
+    ]
+  },
+  {
+    "id": "atlas-029",
+    "date": "2026-11-04",
+    "durationMinutes": 11,
+    "persona": "Data lead · Marketplace",
+    "outcome": "trial",
+    "features": [
+      "integrations",
+      "automations"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "integrations",
+        "text": "How fresh is the Slack notification data?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-030",
+    "date": "2026-11-23",
+    "durationMinutes": 30,
+    "persona": "Product manager · Scale-up",
+    "outcome": "meeting",
+    "features": [
+      "bases",
+      "views"
+    ],
+    "frictionEvents": [],
+    "competitors": [
+      {
+        "name": "Notion",
+        "context": "Leaving Notion for richer data"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "bases",
+        "text": "Can we template bases for each customer?"
+      },
+      {
+        "featureId": "views",
+        "text": "How many views can one base hold?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-031",
+    "date": "2026-12-27",
+    "durationMinutes": 28,
+    "persona": "Security lead · Enterprise",
+    "outcome": "trial",
+    "features": [
+      "bases",
+      "permissions",
+      "sync"
+    ],
+    "frictionEvents": [],
+    "competitors": [
+      {
+        "name": "Smartsheet",
+        "context": "Smartsheet for Gantt, Atlas for ops"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "bases",
+        "text": "Can we template bases for each customer?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-032",
+    "date": "2026-11-01",
+    "durationMinutes": 29,
+    "persona": "Security lead · Enterprise",
+    "outcome": "trial",
+    "features": [
+      "automations"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Prospect interrupted during Interfaces tour",
+        "kgGap": false
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "automations",
+        "text": "Does this replace our Monday automations?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-033",
+    "date": "2026-11-08",
+    "durationMinutes": 28,
+    "persona": "Security lead · Enterprise",
+    "outcome": "trial",
+    "features": [
+      "integrations",
+      "permissions"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Prospect interrupted during Interfaces tour",
+        "kgGap": false
+      },
+      {
+        "moment": "Asked twice how SCIM sync works",
+        "kgGap": true
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "integrations",
+        "text": "Is there a native Salesforce sync?"
+      },
+      {
+        "featureId": "permissions",
+        "text": "We need SSO before we roll this out."
+      }
+    ]
+  },
+  {
+    "id": "atlas-034",
+    "date": "2026-11-02",
+    "durationMinutes": 13,
+    "persona": "Founder · Early stage",
+    "outcome": "trial",
+    "features": [
+      "views",
+      "sync"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "No clear answer on warehouse conflict resolution",
+        "kgGap": true
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "views",
+        "text": "How many views can one base hold?"
+      },
+      {
+        "featureId": "sync",
+        "text": "How reliable is two-way sync with our warehouse?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-035",
+    "date": "2026-11-22",
+    "durationMinutes": 23,
+    "persona": "Security lead · Enterprise",
+    "outcome": "trial",
+    "features": [
+      "permissions",
+      "automations",
+      "forms"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Prospect interrupted during Interfaces tour",
+        "kgGap": false
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Coda",
+        "context": "Coda docs feel close but weaker on sync"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "permissions",
+        "text": "Is SCIM available for group sync?"
+      },
+      {
+        "featureId": "automations",
+        "text": "Can automations fire on linked-record changes?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-036",
+    "date": "2026-12-28",
+    "durationMinutes": 15,
+    "persona": "CS leader · B2B SaaS",
+    "outcome": "nurture",
+    "features": [
+      "automations",
+      "integrations"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Prospect interrupted during Interfaces tour",
+        "kgGap": false
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "automations",
+        "text": "Can automations fire on linked-record changes?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-037",
+    "date": "2026-11-18",
+    "durationMinutes": 31,
+    "persona": "Product manager · Scale-up",
+    "outcome": "meeting",
+    "features": [
+      "integrations",
+      "views"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Agent hedged on row-level permissions",
+        "kgGap": true
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "integrations",
+        "text": "Is there a native Salesforce sync?"
+      },
+      {
+        "featureId": "views",
+        "text": "How many views can one base hold?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-038",
+    "date": "2026-12-18",
+    "durationMinutes": 21,
+    "persona": "Product manager · Scale-up",
+    "outcome": "nurture",
+    "features": [
+      "integrations"
+    ],
+    "frictionEvents": [],
+    "competitors": [
+      {
+        "name": "Monday",
+        "context": "Evaluating Monday vs Atlas boards"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "integrations",
+        "text": "Is there a native Salesforce sync?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-039",
+    "date": "2026-11-16",
+    "durationMinutes": 23,
+    "persona": "Product manager · Scale-up",
+    "outcome": "trial",
+    "features": [
+      "automations",
+      "permissions"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Reprompted about Salesforce field mapping",
+        "kgGap": true
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "automations",
+        "text": "Does this replace our Monday automations?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-040",
+    "date": "2026-12-24",
+    "durationMinutes": 8,
+    "persona": "RevOps · Growth stage",
+    "outcome": "lost",
+    "features": [
+      "automations",
+      "forms",
+      "interfaces"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Prospect interrupted during Interfaces tour",
+        "kgGap": false
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Smartsheet",
+        "context": "Migrating from Smartsheet grids"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "automations",
+        "text": "Can automations fire on linked-record changes?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-041",
+    "date": "2026-12-21",
+    "durationMinutes": 35,
+    "persona": "Ops lead · Series B SaaS",
+    "outcome": "trial",
+    "features": [
+      "integrations"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "integrations",
+        "text": "How fresh is the Slack notification data?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-042",
+    "date": "2026-11-11",
+    "durationMinutes": 32,
+    "persona": "CS leader · B2B SaaS",
+    "outcome": "trial",
+    "features": [
+      "forms",
+      "sync"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "forms",
+        "text": "Can external partners submit via forms without seats?"
+      },
+      {
+        "featureId": "sync",
+        "text": "How reliable is two-way sync with our warehouse?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-043",
+    "date": "2026-12-21",
+    "durationMinutes": 10,
+    "persona": "RevOps · Growth stage",
+    "outcome": "lost",
+    "features": [
+      "integrations",
+      "automations"
+    ],
+    "frictionEvents": [],
+    "competitors": [
+      {
+        "name": "Notion",
+        "context": "Comparing workspaces to Notion"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "integrations",
+        "text": "Is there a native Salesforce sync?"
+      },
+      {
+        "featureId": "automations",
+        "text": "Does this replace our Monday automations?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-044",
+    "date": "2026-11-21",
+    "durationMinutes": 9,
+    "persona": "Product manager · Scale-up",
+    "outcome": "trial",
+    "features": [
+      "views"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Agent hedged on row-level permissions",
+        "kgGap": true
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Coda",
+        "context": "Team likes Coda packs"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "views",
+        "text": "How many views can one base hold?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-045",
+    "date": "2026-12-18",
+    "durationMinutes": 17,
+    "persona": "Ops lead · Series B SaaS",
+    "outcome": "trial",
+    "features": [
+      "permissions",
+      "bases",
+      "automations"
+    ],
+    "frictionEvents": [],
+    "competitors": [
+      {
+        "name": "Monday",
+        "context": "Evaluating Monday vs Atlas boards"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "permissions",
+        "text": "Is SCIM available for group sync?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-046",
+    "date": "2026-11-15",
+    "durationMinutes": 26,
+    "persona": "Founder · Early stage",
+    "outcome": "nurture",
+    "features": [
+      "sync",
+      "permissions"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Prospect interrupted during Interfaces tour",
+        "kgGap": false
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "sync",
+        "text": "How reliable is two-way sync with our warehouse?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-047",
+    "date": "2026-12-26",
+    "durationMinutes": 24,
+    "persona": "Founder · Early stage",
+    "outcome": "trial",
+    "features": [
+      "forms",
+      "permissions"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Reprompted about Salesforce field mapping",
+        "kgGap": true
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "forms",
+        "text": "Can external partners submit via forms without seats?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-048",
+    "date": "2026-12-24",
+    "durationMinutes": 11,
+    "persona": "Data lead · Marketplace",
+    "outcome": "meeting",
+    "features": [
+      "automations",
+      "bases",
+      "sync"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "automations",
+        "text": "Does this replace our Monday automations?"
+      },
+      {
+        "featureId": "bases",
+        "text": "Can we template bases for each customer?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-049",
+    "date": "2026-12-26",
+    "durationMinutes": 26,
+    "persona": "Security lead · Enterprise",
+    "outcome": "lost",
+    "features": [
+      "interfaces"
+    ],
+    "frictionEvents": [],
+    "competitors": [
+      {
+        "name": "Coda",
+        "context": "Coda docs feel close but weaker on sync"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "interfaces",
+        "text": "Can end users get a clean interface without seeing the grid?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-050",
+    "date": "2026-12-22",
+    "durationMinutes": 11,
+    "persona": "Security lead · Enterprise",
+    "outcome": "trial",
+    "features": [
+      "permissions",
+      "interfaces",
+      "views"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "No clear answer on warehouse conflict resolution",
+        "kgGap": true
+      },
+      {
+        "moment": "Asked twice how SCIM sync works",
+        "kgGap": true
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "permissions",
+        "text": "Can we do row-level permissions for contractors?"
+      },
+      {
+        "featureId": "interfaces",
+        "text": "Do interfaces support role-based layouts?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-051",
+    "date": "2026-11-14",
+    "durationMinutes": 33,
+    "persona": "Product manager · Scale-up",
+    "outcome": "trial",
+    "features": [
+      "views",
+      "integrations"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Asked twice how SCIM sync works",
+        "kgGap": true
+      },
+      {
+        "moment": "Asked twice how SCIM sync works",
+        "kgGap": true
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "views",
+        "text": "How many views can one base hold?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-052",
+    "date": "2026-12-05",
+    "durationMinutes": 19,
+    "persona": "Security lead · Enterprise",
+    "outcome": "trial",
+    "features": [
+      "views",
+      "permissions"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "No clear answer on warehouse conflict resolution",
+        "kgGap": true
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "views",
+        "text": "Do filtered views stay live for stakeholders?"
+      },
+      {
+        "featureId": "permissions",
+        "text": "Is SCIM available for group sync?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-053",
+    "date": "2026-11-12",
+    "durationMinutes": 10,
+    "persona": "Founder · Early stage",
+    "outcome": "lost",
+    "features": [
+      "views"
+    ],
+    "frictionEvents": [],
+    "competitors": [
+      {
+        "name": "Monday",
+        "context": "Evaluating Monday vs Atlas boards"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "views",
+        "text": "Do filtered views stay live for stakeholders?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-054",
+    "date": "2026-12-05",
+    "durationMinutes": 35,
+    "persona": "Security lead · Enterprise",
+    "outcome": "trial",
+    "features": [
+      "sync",
+      "permissions"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "sync",
+        "text": "How reliable is two-way sync with our warehouse?"
+      },
+      {
+        "featureId": "permissions",
+        "text": "We need SSO before we roll this out."
+      }
+    ]
+  },
+  {
+    "id": "atlas-055",
+    "date": "2026-12-10",
+    "durationMinutes": 13,
+    "persona": "Product manager · Scale-up",
+    "outcome": "lost",
+    "features": [
+      "sync",
+      "automations",
+      "forms"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Prospect interrupted during Interfaces tour",
+        "kgGap": false
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "sync",
+        "text": "How reliable is two-way sync with our warehouse?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-056",
+    "date": "2026-12-05",
+    "durationMinutes": 9,
+    "persona": "Founder · Early stage",
+    "outcome": "nurture",
+    "features": [
+      "automations",
+      "sync"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "automations",
+        "text": "Can automations fire on linked-record changes?"
+      },
+      {
+        "featureId": "sync",
+        "text": "How reliable is two-way sync with our warehouse?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-057",
+    "date": "2026-11-15",
+    "durationMinutes": 21,
+    "persona": "Ops lead · Series B SaaS",
+    "outcome": "nurture",
+    "features": [
+      "bases"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Agent hedged on row-level permissions",
+        "kgGap": true
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "bases",
+        "text": "Can we template bases for each customer?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-058",
+    "date": "2026-12-21",
+    "durationMinutes": 22,
+    "persona": "Ops lead · Series B SaaS",
+    "outcome": "lost",
+    "features": [
+      "permissions"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Confused by automation trigger UI",
+        "kgGap": false
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "permissions",
+        "text": "We need SSO before we roll this out."
+      }
+    ]
+  },
+  {
+    "id": "atlas-059",
+    "date": "2026-11-19",
+    "durationMinutes": 34,
+    "persona": "RevOps · Growth stage",
+    "outcome": "lost",
+    "features": [
+      "automations",
+      "integrations",
+      "permissions"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Agent hedged on row-level permissions",
+        "kgGap": true
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Smartsheet",
+        "context": "Migrating from Smartsheet grids"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "automations",
+        "text": "Can automations fire on linked-record changes?"
+      },
+      {
+        "featureId": "integrations",
+        "text": "Is there a native Salesforce sync?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-060",
+    "date": "2026-11-17",
+    "durationMinutes": 29,
+    "persona": "CS leader · B2B SaaS",
+    "outcome": "lost",
+    "features": [
+      "integrations",
+      "forms"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "integrations",
+        "text": "How fresh is the Slack notification data?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-061",
+    "date": "2026-11-12",
+    "durationMinutes": 9,
+    "persona": "Ops lead · Series B SaaS",
+    "outcome": "nurture",
+    "features": [
+      "views",
+      "bases"
+    ],
+    "frictionEvents": [],
+    "competitors": [
+      {
+        "name": "Monday",
+        "context": "Evaluating Monday vs Atlas boards"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "views",
+        "text": "How many views can one base hold?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-062",
+    "date": "2026-12-10",
+    "durationMinutes": 31,
+    "persona": "Data lead · Marketplace",
+    "outcome": "trial",
+    "features": [
+      "automations",
+      "sync",
+      "permissions"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "automations",
+        "text": "Can automations fire on linked-record changes?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-063",
+    "date": "2026-11-14",
+    "durationMinutes": 8,
+    "persona": "RevOps · Growth stage",
+    "outcome": "nurture",
+    "features": [
+      "automations"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Confused by automation trigger UI",
+        "kgGap": false
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Smartsheet",
+        "context": "Migrating from Smartsheet grids"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "automations",
+        "text": "Does this replace our Monday automations?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-064",
+    "date": "2026-11-21",
+    "durationMinutes": 12,
+    "persona": "CS leader · B2B SaaS",
+    "outcome": "trial",
+    "features": [
+      "integrations"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "No clear answer on warehouse conflict resolution",
+        "kgGap": true
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "integrations",
+        "text": "How fresh is the Slack notification data?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-065",
+    "date": "2026-12-23",
+    "durationMinutes": 24,
+    "persona": "RevOps · Growth stage",
+    "outcome": "nurture",
+    "features": [
+      "permissions",
+      "sync"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Confused by automation trigger UI",
+        "kgGap": false
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Coda",
+        "context": "Coda docs feel close but weaker on sync"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "permissions",
+        "text": "Is SCIM available for group sync?"
+      },
+      {
+        "featureId": "sync",
+        "text": "What happens if sync conflicts on the same row?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-066",
+    "date": "2026-12-11",
+    "durationMinutes": 31,
+    "persona": "Product manager · Scale-up",
+    "outcome": "trial",
+    "features": [
+      "sync"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Agent hedged on row-level permissions",
+        "kgGap": true
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "sync",
+        "text": "How reliable is two-way sync with our warehouse?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-067",
+    "date": "2026-11-17",
+    "durationMinutes": 35,
+    "persona": "IT admin · Mid-market",
+    "outcome": "trial",
+    "features": [
+      "integrations",
+      "permissions"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Confused by automation trigger UI",
+        "kgGap": false
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "integrations",
+        "text": "Is there a native Salesforce sync?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-068",
+    "date": "2026-12-22",
+    "durationMinutes": 34,
+    "persona": "RevOps · Growth stage",
+    "outcome": "nurture",
+    "features": [
+      "interfaces",
+      "forms"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "interfaces",
+        "text": "Can end users get a clean interface without seeing the grid?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-069",
+    "date": "2026-11-18",
+    "durationMinutes": 15,
+    "persona": "IT admin · Mid-market",
+    "outcome": "nurture",
+    "features": [
+      "interfaces",
+      "sync",
+      "permissions"
+    ],
+    "frictionEvents": [],
+    "competitors": [
+      {
+        "name": "Notion",
+        "context": "Leaving Notion for richer data"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "interfaces",
+        "text": "Do interfaces support role-based layouts?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-070",
+    "date": "2026-12-25",
+    "durationMinutes": 27,
+    "persona": "CS leader · B2B SaaS",
+    "outcome": "nurture",
+    "features": [
+      "permissions"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "permissions",
+        "text": "Can we do row-level permissions for contractors?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-071",
+    "date": "2026-11-22",
+    "durationMinutes": 29,
+    "persona": "Product manager · Scale-up",
+    "outcome": "meeting",
+    "features": [
+      "forms"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Agent hedged on row-level permissions",
+        "kgGap": true
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Notion",
+        "context": "Leaving Notion for richer data"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "forms",
+        "text": "Can external partners submit via forms without seats?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-072",
+    "date": "2026-12-02",
+    "durationMinutes": 21,
+    "persona": "RevOps · Growth stage",
+    "outcome": "trial",
+    "features": [
+      "views",
+      "permissions"
+    ],
+    "frictionEvents": [],
+    "competitors": [
+      {
+        "name": "Coda",
+        "context": "Coda docs feel close but weaker on sync"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "views",
+        "text": "Do filtered views stay live for stakeholders?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-073",
+    "date": "2026-12-11",
+    "durationMinutes": 33,
+    "persona": "CS leader · B2B SaaS",
+    "outcome": "lost",
+    "features": [
+      "automations"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "automations",
+        "text": "Can automations fire on linked-record changes?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-074",
+    "date": "2026-12-01",
+    "durationMinutes": 20,
+    "persona": "Security lead · Enterprise",
+    "outcome": "trial",
+    "features": [
+      "permissions",
+      "bases"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "permissions",
+        "text": "Is SCIM available for group sync?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-075",
+    "date": "2026-11-02",
+    "durationMinutes": 26,
+    "persona": "Ops lead · Series B SaaS",
+    "outcome": "trial",
+    "features": [
+      "sync",
+      "permissions"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "sync",
+        "text": "What happens if sync conflicts on the same row?"
+      },
+      {
+        "featureId": "permissions",
+        "text": "Is SCIM available for group sync?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-076",
+    "date": "2026-12-07",
+    "durationMinutes": 34,
+    "persona": "RevOps · Growth stage",
+    "outcome": "nurture",
+    "features": [
+      "bases"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Asked twice how SCIM sync works",
+        "kgGap": true
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Coda",
+        "context": "Team likes Coda packs"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "bases",
+        "text": "How many bases can one workspace hold?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-077",
+    "date": "2026-11-19",
+    "durationMinutes": 22,
+    "persona": "Ops lead · Series B SaaS",
+    "outcome": "trial",
+    "features": [
+      "automations"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Asked twice how SCIM sync works",
+        "kgGap": true
+      },
+      {
+        "moment": "Confused by automation trigger UI",
+        "kgGap": false
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "automations",
+        "text": "Does this replace our Monday automations?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-078",
+    "date": "2026-12-01",
+    "durationMinutes": 20,
+    "persona": "Data lead · Marketplace",
+    "outcome": "trial",
+    "features": [
+      "permissions",
+      "bases",
+      "interfaces"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "permissions",
+        "text": "Is SCIM available for group sync?"
+      },
+      {
+        "featureId": "bases",
+        "text": "How many bases can one workspace hold?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-079",
+    "date": "2026-12-03",
+    "durationMinutes": 19,
+    "persona": "Data lead · Marketplace",
+    "outcome": "meeting",
+    "features": [
+      "automations"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Reprompted about Salesforce field mapping",
+        "kgGap": true
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "automations",
+        "text": "Does this replace our Monday automations?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-080",
+    "date": "2026-11-01",
+    "durationMinutes": 24,
+    "persona": "Product manager · Scale-up",
+    "outcome": "trial",
+    "features": [
+      "automations",
+      "permissions",
+      "integrations"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Prospect interrupted during Interfaces tour",
+        "kgGap": false
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Coda",
+        "context": "Coda docs feel close but weaker on sync"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "automations",
+        "text": "Does this replace our Monday automations?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-081",
+    "date": "2026-12-19",
+    "durationMinutes": 12,
+    "persona": "Ops lead · Series B SaaS",
+    "outcome": "nurture",
+    "features": [
+      "forms",
+      "integrations",
+      "views"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Confused by automation trigger UI",
+        "kgGap": false
+      },
+      {
+        "moment": "Prospect interrupted during Interfaces tour",
+        "kgGap": false
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Monday",
+        "context": "Evaluating Monday vs Atlas boards"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "forms",
+        "text": "Do forms support conditional fields?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-082",
+    "date": "2026-12-02",
+    "durationMinutes": 9,
+    "persona": "IT admin · Mid-market",
+    "outcome": "lost",
+    "features": [
+      "bases",
+      "permissions"
+    ],
+    "frictionEvents": [],
+    "competitors": [
+      {
+        "name": "Coda",
+        "context": "Team likes Coda packs"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "bases",
+        "text": "How many bases can one workspace hold?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-083",
+    "date": "2026-11-22",
+    "durationMinutes": 8,
+    "persona": "Ops lead · Series B SaaS",
+    "outcome": "meeting",
+    "features": [
+      "views",
+      "bases",
+      "integrations"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "No clear answer on warehouse conflict resolution",
+        "kgGap": true
+      },
+      {
+        "moment": "Asked twice how SCIM sync works",
+        "kgGap": true
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Monday",
+        "context": "Evaluating Monday vs Atlas boards"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "views",
+        "text": "Do filtered views stay live for stakeholders?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-084",
+    "date": "2026-11-27",
+    "durationMinutes": 28,
+    "persona": "Product manager · Scale-up",
+    "outcome": "trial",
+    "features": [
+      "bases",
+      "interfaces",
+      "integrations"
+    ],
+    "frictionEvents": [],
+    "competitors": [
+      {
+        "name": "Smartsheet",
+        "context": "Smartsheet for Gantt, Atlas for ops"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "bases",
+        "text": "Can we template bases for each customer?"
+      },
+      {
+        "featureId": "interfaces",
+        "text": "Do interfaces support role-based layouts?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-085",
+    "date": "2026-11-23",
+    "durationMinutes": 27,
+    "persona": "IT admin · Mid-market",
+    "outcome": "meeting",
+    "features": [
+      "views",
+      "interfaces"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Asked twice how SCIM sync works",
+        "kgGap": true
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Monday",
+        "context": "Evaluating Monday vs Atlas boards"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "views",
+        "text": "How many views can one base hold?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-086",
+    "date": "2026-11-05",
+    "durationMinutes": 31,
+    "persona": "Data lead · Marketplace",
+    "outcome": "meeting",
+    "features": [
+      "views",
+      "forms",
+      "integrations"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Reprompted about Salesforce field mapping",
+        "kgGap": true
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "views",
+        "text": "How many views can one base hold?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-087",
+    "date": "2026-11-24",
+    "durationMinutes": 33,
+    "persona": "Product manager · Scale-up",
+    "outcome": "trial",
+    "features": [
+      "interfaces"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "No clear answer on warehouse conflict resolution",
+        "kgGap": true
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "interfaces",
+        "text": "Can end users get a clean interface without seeing the grid?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-088",
+    "date": "2026-12-07",
+    "durationMinutes": 30,
+    "persona": "Product manager · Scale-up",
+    "outcome": "meeting",
+    "features": [
+      "automations"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "No clear answer on warehouse conflict resolution",
+        "kgGap": true
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "automations",
+        "text": "Can automations fire on linked-record changes?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-089",
+    "date": "2026-12-27",
+    "durationMinutes": 30,
+    "persona": "Founder · Early stage",
+    "outcome": "nurture",
+    "features": [
+      "automations"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Agent hedged on row-level permissions",
+        "kgGap": true
+      },
+      {
+        "moment": "Asked twice how SCIM sync works",
+        "kgGap": true
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "automations",
+        "text": "Does this replace our Monday automations?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-090",
+    "date": "2026-11-03",
+    "durationMinutes": 13,
+    "persona": "Ops lead · Series B SaaS",
+    "outcome": "lost",
+    "features": [
+      "views",
+      "interfaces",
+      "integrations"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "No clear answer on warehouse conflict resolution",
+        "kgGap": true
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Monday",
+        "context": "Already automating in Monday"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "views",
+        "text": "Do filtered views stay live for stakeholders?"
+      },
+      {
+        "featureId": "interfaces",
+        "text": "Can end users get a clean interface without seeing the grid?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-091",
+    "date": "2026-11-21",
+    "durationMinutes": 16,
+    "persona": "IT admin · Mid-market",
+    "outcome": "trial",
+    "features": [
+      "permissions",
+      "automations",
+      "integrations"
+    ],
+    "frictionEvents": [],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "permissions",
+        "text": "We need SSO before we roll this out."
+      },
+      {
+        "featureId": "automations",
+        "text": "Does this replace our Monday automations?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-092",
+    "date": "2026-11-02",
+    "durationMinutes": 12,
+    "persona": "Product manager · Scale-up",
+    "outcome": "meeting",
+    "features": [
+      "views",
+      "interfaces"
+    ],
+    "frictionEvents": [],
+    "competitors": [
+      {
+        "name": "Coda",
+        "context": "Coda docs feel close but weaker on sync"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "views",
+        "text": "How many views can one base hold?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-093",
+    "date": "2026-12-09",
+    "durationMinutes": 22,
+    "persona": "CS leader · B2B SaaS",
+    "outcome": "lost",
+    "features": [
+      "sync",
+      "integrations"
+    ],
+    "frictionEvents": [],
+    "competitors": [
+      {
+        "name": "Monday",
+        "context": "Already automating in Monday"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "sync",
+        "text": "What happens if sync conflicts on the same row?"
+      },
+      {
+        "featureId": "integrations",
+        "text": "How fresh is the Slack notification data?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-094",
+    "date": "2026-11-02",
+    "durationMinutes": 28,
+    "persona": "Data lead · Marketplace",
+    "outcome": "trial",
+    "features": [
+      "permissions"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Prospect interrupted during Interfaces tour",
+        "kgGap": false
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "permissions",
+        "text": "Can we do row-level permissions for contractors?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-095",
+    "date": "2026-12-27",
+    "durationMinutes": 24,
+    "persona": "Product manager · Scale-up",
+    "outcome": "meeting",
+    "features": [
+      "views"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "No clear answer on warehouse conflict resolution",
+        "kgGap": true
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Smartsheet",
+        "context": "Migrating from Smartsheet grids"
+      }
+    ],
+    "quotes": [
+      {
+        "featureId": "views",
+        "text": "Do filtered views stay live for stakeholders?"
+      }
+    ]
+  },
+  {
+    "id": "atlas-096",
+    "date": "2026-11-18",
+    "durationMinutes": 31,
+    "persona": "IT admin · Mid-market",
+    "outcome": "lost",
+    "features": [
+      "automations"
+    ],
+    "frictionEvents": [
+      {
+        "moment": "Agent hedged on row-level permissions",
+        "kgGap": true
+      }
+    ],
+    "competitors": [],
+    "quotes": [
+      {
+        "featureId": "automations",
+        "text": "Can automations fire on linked-record changes?"
+      }
+    ]
+  }
+]
