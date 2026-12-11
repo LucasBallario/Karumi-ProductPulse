@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary: #2c2724;
+  --color-canvas: #ffffff;
+  --color-surface: #fbf9f5;
+  --color-ink: #000000;
+  --color-body: #0c0a09;
+  --color-muted: #1c1917;
+  --color-faint: #44403c;
+  --color-hairline: #ebebeb;
+  --color-accent: #db4f51;
+  --color-accent-hot: #fe5a00;
+  --color-neutral: #7f7474;
+  --font-display: "Tiempos Headline", "Times New Roman", serif;
+  --font-body: var(--font-inter), Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background: var(--color-canvas);
+  color: var(--color-body);
+  font-family: var(--font-body);
+}
