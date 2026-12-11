@@ -4,7 +4,11 @@ import { useState } from "react";
 import { SamplePrompts } from "@/components/live-pulse/SamplePrompts";
 import type { PulseResponse } from "@/lib/pulse/schema";
 
-export function LivePulsePanel() {
+type LivePulsePanelProps = {
+  onClassified?: (pulse: PulseResponse) => void;
+};
+
+export function LivePulsePanel({ onClassified }: LivePulsePanelProps) {
   const [text, setText] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -33,6 +37,7 @@ export function LivePulsePanel() {
         return;
       }
       setResult(data);
+      onClassified?.(data);
     } catch {
       setError("Network error. Try again.");
       setResult(null);
@@ -53,8 +58,8 @@ export function LivePulsePanel() {
         </h2>
       </div>
       <p className="mt-1 text-sm text-[var(--color-neutral)]">
-        Paste a demo transcript. Classification stays local — it does not rewrite
-        the dashboard history.
+        Paste a demo transcript. Analyze updates the dashboard live for this
+        session (not persisted).
       </p>
 
       <div className="mt-4">

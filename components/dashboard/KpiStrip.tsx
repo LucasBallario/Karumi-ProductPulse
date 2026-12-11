@@ -12,7 +12,8 @@ function Kpi({ label, value }: { label: string; value: string }) {
         {label}
       </p>
       <p
-        className="mt-1 text-2xl text-[var(--color-primary)]"
+        key={value}
+        className="kpi-value mt-1 text-2xl text-[var(--color-primary)]"
         style={{ fontFamily: "var(--font-display)" }}
       >
         {value}
