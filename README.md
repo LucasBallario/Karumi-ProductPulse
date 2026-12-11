@@ -27,6 +27,6 @@ npm test
 
 ## Stack
 
-Next.js, TypeScript, Tailwind, Vitest, OpenAI (`gpt-4o-mini`). Spec and plan live under `docs/superpowers/`.
+Next.js, TypeScript, Tailwind, Vitest, OpenAI. 
 
-Built by Lucas Ballario.
+
