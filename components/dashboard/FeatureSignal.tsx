@@ -49,9 +49,9 @@ export function FeatureSignal({ rows }: { rows: FeatureRow[] }) {
               </button>
               {open && row.quotes.length > 0 && (
                 <ul className="mt-2 space-y-2 border-l-2 border-[var(--color-accent)] pl-3">
-                  {row.quotes.slice(0, 4).map((quote) => (
+                  {row.quotes.slice(0, 4).map((quote, index) => (
                     <li
-                      key={quote}
+                      key={`${row.id}-${index}`}
                       className="text-sm italic text-[var(--color-faint)]"
                     >
                       “{quote}”
