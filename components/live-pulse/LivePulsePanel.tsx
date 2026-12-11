@@ -71,7 +71,7 @@ export function LivePulsePanel() {
         onChange={(e) => setText(e.target.value)}
         rows={8}
         placeholder="Paste a demo transcript or question…"
-        className="mt-3 w-full resize-y rounded-[8px] border border-[var(--color-hairline)] bg-[var(--color-surface)] p-3 text-sm text-[var(--color-body)] outline-none transition-colors focus:border-[var(--color-accent)] focus:bg-white"
+        className="transcript-scroll mt-3 w-full resize-y rounded-[8px] border border-[var(--color-hairline)] bg-[var(--color-surface)] p-3 text-sm text-[var(--color-body)] outline-none transition-colors focus:border-[var(--color-accent)] focus:bg-white"
       />
 
       <button
