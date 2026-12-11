@@ -38,7 +38,7 @@ export function DashboardShell({ header, left }: DashboardShellProps) {
             className={
               hasResult
                 ? "space-y-4"
-                : "space-y-4 lg:min-h-0 lg:overflow-y-auto lg:overscroll-contain lg:pr-1"
+                : "scroll-quiet space-y-4 lg:min-h-0 lg:overflow-y-auto lg:overscroll-contain"
             }
           >
             {left}
