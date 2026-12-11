@@ -1,5 +1,7 @@
 import type { FeatureId } from "./taxonomy";
 
+export type { FeatureId };
+
 export type Outcome = "trial" | "meeting" | "lost" | "nurture";
 
 export type FrictionEvent = {
