@@ -1,4 +1,5 @@
 import OpenAI from "openai";
+import { normalizePulsePayload } from "./normalize";
 import {
   emptyPulseResponse,
   pulseResponseSchema,
@@ -45,9 +46,16 @@ function defaultCompleter(): Completer {
 function parseResponse(raw: string): PulseResponse | null {
   try {
     const json = JSON.parse(raw) as unknown;
-    const parsed = pulseResponseSchema.safeParse(json);
+    const normalized = normalizePulsePayload(json);
+    const parsed = pulseResponseSchema.safeParse(normalized);
+    if (!parsed.success && process.env.NODE_ENV !== "production") {
+      console.error("[pulse] schema mismatch", parsed.error.flatten(), raw);
+    }
     return parsed.success ? parsed.data : null;
-  } catch {
+  } catch (error) {
+    if (process.env.NODE_ENV !== "production") {
+      console.error("[pulse] JSON parse failed", error, raw);
+    }
     return null;
   }
 }

@@ -42,7 +42,9 @@ export function rankFeatures(sessions: DemoSession[]) {
         count: 0,
         quotes: [],
       };
-      row.quotes.push(quote.text);
+      if (!row.quotes.includes(quote.text)) {
+        row.quotes.push(quote.text);
+      }
       map.set(quote.featureId, row);
     }
   }
