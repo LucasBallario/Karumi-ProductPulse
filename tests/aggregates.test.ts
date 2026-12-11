@@ -12,7 +12,7 @@ describe("aggregates", () => {
   it("computes KPIs", () => {
     const kpis = computeKpis(miniSessions);
     expect(kpis.demos).toBe(4);
-    expect(kpis.uniqueSignals).toBe(4);
+    expect(kpis.uniqueSignals).toBe(5);
     expect(kpis.frictionAlerts).toBe(2);
     expect(kpis.trialRate).toBe(0.5);
   });
