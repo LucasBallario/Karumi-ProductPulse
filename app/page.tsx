@@ -4,7 +4,7 @@ import { ConversionStrip } from "@/components/dashboard/ConversionStrip";
 import { FeatureSignal } from "@/components/dashboard/FeatureSignal";
 import { FrictionMap } from "@/components/dashboard/FrictionMap";
 import { KpiStrip } from "@/components/dashboard/KpiStrip";
-import { LivePulsePanel } from "@/components/live-pulse/LivePulsePanel";
+import { DashboardShell } from "@/components/DashboardShell";
 import {
   computeKpis,
   conversionByFeature,
@@ -25,24 +25,19 @@ export default function Home() {
   const conversion = conversionByFeature(sessions);
 
   return (
-    <main className="page-shell">
-      <div className="mx-auto max-w-[1400px] px-4 py-6 md:px-8 md:py-8">
-        <AppHeader demos={kpis.demos} />
-        <div className="mt-6 grid gap-6 lg:grid-cols-[1.4fr_1fr]">
-          <div className="space-y-4">
-            <KpiStrip {...kpis} />
-            <FeatureSignal rows={features} />
-            <div className="grid gap-4 md:grid-cols-2">
-              <FrictionMap rows={friction} />
-              <CompetitiveIntel rows={competitors} />
-            </div>
-            <ConversionStrip rows={conversion} />
+    <DashboardShell
+      header={<AppHeader demos={kpis.demos} />}
+      left={
+        <>
+          <KpiStrip {...kpis} />
+          <FeatureSignal rows={features} />
+          <div className="grid gap-4 md:grid-cols-2">
+            <FrictionMap rows={friction} />
+            <CompetitiveIntel rows={competitors} />
           </div>
-          <div className="lg:sticky lg:top-6 lg:self-start">
-            <LivePulsePanel />
-          </div>
-        </div>
-      </div>
-    </main>
+          <ConversionStrip rows={conversion} />
+        </>
+      }
+    />
   );
 }
